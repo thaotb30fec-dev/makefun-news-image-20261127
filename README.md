@@ -1,5 +1,10 @@
 # Sum up 27 November's world news in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/thaotb30fec-dev/makefun-news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/thaotb30fec-dev/makefun-news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
+
+
 Entry for make.fun bounty `news-image-20261127` ($100, 50 paid places).
 Deadline: 2026-11-29 07:00 +07 (2026-11-29T00:00:00Z).
 
